@@ -1,0 +1,11 @@
+Titres dont l'appariement YouTube est incertain — à vérifier manuellement.
+Seuil de confiance : 85
+
+#26 Korin — Seyi Vibez (feat. Burna Boy)
+    aucun candidat retenu (recherche en échec)
+
+#32 Jaiye — Olamide (feat. FOLA)
+    aucun candidat retenu (recherche en échec)
+
+#45 BALARABA — Sadiq Saleh
+    aucun candidat retenu (recherche en échec)
